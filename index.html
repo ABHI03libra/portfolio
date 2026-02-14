@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abhishek Thakur | Portfolio</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: radial-gradient(circle at 50% 20%, #1e293b 0%, #0b0f19 60%, #000000 100%);
+    color: white;
+    overflow-x: hidden;
+}
+
+/* Cursor Glow */
+.cursor-glow {
+    position: fixed;
+    width: 280px;
+    height: 280px;
+    background: radial-gradient(circle, rgba(250,204,21,0.25) 0%, transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+}
+
+/* Shooting Stars */
+.star {
+    position: fixed;
+    width: 2px;
+    height: 100px;
+    background: linear-gradient(to bottom, #facc15, transparent);
+    top: -120px;
+    opacity: 0.4;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    from { transform: translateY(0) translateX(0); }
+    to { transform: translateY(120vh) translateX(120px); }
+}
+
+/* Layout */
+header {
+    padding: 20px 60px;
+    background: #111827;
+    position: relative;
+    z-index: 2;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.highlight {
+    color: #facc15;
+}
+
+.hero {
+    padding: 120px 60px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero h1 {
+    font-size: 44px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: #9ca3af;
+    max-width: 600px;
+}
+
+.section {
+    padding: 80px 60px;
+    position: relative;
+    z-index: 2;
+}
+
+.card {
+    background: #1f2937;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px rgba(250,204,21,0.2);
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #facc15;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="cursor-glow"></div>
+
+<div class="star" style="left:10%; animation-duration:6s;"></div>
+<div class="star" style="left:35%; animation-duration:8s;"></div>
+<div class="star" style="left:60%; animation-duration:5s;"></div>
+<div class="star" style="left:80%; animation-duration:7s;"></div>
+
+<header>
+<div class="logo">Abhishek <span class="highlight">Thakur</span></div>
+</header>
+
+<div class="hero">
+<h1>Freelance Web Developer & Digital Strategist</h1>
+<p>I build modern, high-converting websites for startups and ambitious businesses.</p>
+<a href="#work" class="btn">View My Work ↓</a>
+</div>
+
+<div id="work" class="section">
+<h2>Selected Work</h2>
+
+<div class="card">
+<h3>Bloom & Grace Florist</h3>
+<a href="flower.html" class="btn">View Project</a>
+</div>
+
+<div class="card">
+<h3>Velvet Brew Café</h3>
+<a href="cafe.html" class="btn">View Project</a>
+</div>
+
+<div class="card">
+<h3>Aria Heights Realty</h3>
+<a href="realestate.html" class="btn">View Project</a>
+</div>
+</div>
+
+<div class="section">
+<h2>Contact</h2>
+<p>If you’re building something ambitious, let’s connect.</p>
+<a href="https://www.linkedin.com/in/abhishek-thakur-54848b249" target="_blank" class="btn">
+Connect on LinkedIn
+</a>
+</div>
+
+<script>
+const glow = document.querySelector('.cursor-glow');
+
+document.addEventListener('mousemove', (e) => {
+    glow.style.left = e.clientX + 'px';
+    glow.style.top = e.clientY + 'px';
+});
+</script>
+
+</body>
+</html>
+

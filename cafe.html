@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Velvet Brew Café</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #1c1208;
+    color: #f5e6d3;
+    overflow-x: hidden;
+}
+
+/* Warm cursor glow */
+.cursor-glow {
+    position: fixed;
+    width: 250px;
+    height: 250px;
+    background: radial-gradient(circle, rgba(250,180,60,0.25) 0%, transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+}
+
+header {
+    padding: 20px 50px;
+    background: #2b1a0e;
+    display: flex;
+    justify-content: space-between;
+}
+
+.hero {
+    padding: 100px 50px;
+    text-align: center;
+    background-image: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93');
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+section {
+    padding: 60px 50px;
+}
+
+.menu {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #2b1a0e;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.btn {
+    padding: 10px 20px;
+    background: #fbbf24;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="cursor-glow"></div>
+
+<header>
+<h2>Velvet Brew Café</h2>
+<a href="index.html" class="btn">Back to Portfolio</a>
+</header>
+
+<div class="hero">
+<h1>Where Coffee Meets Comfort</h1>
+<p>Mumbai • +91 91234 56789</p>
+</div>
+
+<section>
+<h2>Our Special Menu</h2>
+<div class="menu">
+<div class="card">Espresso</div>
+<div class="card">Cappuccino</div>
+<div class="card">Hazelnut Latte</div>
+<div class="card">Chocolate Brownie</div>
+</div>
+</section>
+
+<script>
+const glow = document.querySelector('.cursor-glow');
+document.addEventListener('mousemove', (e) => {
+    glow.style.left = e.clientX + 'px';
+    glow.style.top = e.clientY + 'px';
+});
+</script>
+
+</body>
+</html>

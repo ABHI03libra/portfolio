@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aria Heights Realty</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: #e2e8f0;
+    overflow-x: hidden;
+}
+
+/* Blue professional glow */
+.cursor-glow {
+    position: fixed;
+    width: 250px;
+    height: 250px;
+    background: radial-gradient(circle, rgba(56,189,248,0.25) 0%, transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+}
+
+header {
+    padding: 20px 50px;
+    background: #1e293b;
+    display: flex;
+    justify-content: space-between;
+}
+
+.hero {
+    padding: 100px 50px;
+    text-align: center;
+    background-image: url('https://images.unsplash.com/photo-1568605114967-8130f3a36994');
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+section {
+    padding: 60px 50px;
+}
+
+.properties {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.btn {
+    padding: 10px 20px;
+    background: #38bdf8;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="cursor-glow"></div>
+
+<header>
+<h2>Aria Heights Realty</h2>
+<a href="index.html" class="btn">Back to Portfolio</a>
+</header>
+
+<div class="hero">
+<h1>Premium Living Spaces</h1>
+<p>Gurgaon • +91 99887 66554</p>
+</div>
+
+<section>
+<h2>Featured Properties</h2>
+<div class="properties">
+<div class="card">Luxury 3BHK Apartment</div>
+<div class="card">Modern Villa with Pool</div>
+<div class="card">Commercial Office Space</div>
+</div>
+</section>
+
+<script>
+const glow = document.querySelector('.cursor-glow');
+document.addEventListener('mousemove', (e) => {
+    glow.style.left = e.clientX + 'px';
+    glow.style.top = e.clientY + 'px';
+});
+</script>
+
+</body>
+</html>
